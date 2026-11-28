@@ -170,12 +170,14 @@ body.reading #ez{opacity:0;transform:translateY(60px);pointer-events:none}
   <p>I don't think I'm really good at putting my feelings into words, but I still want to try because you deserve to hear them.</p>
   <p>First, thank you for coming into my life, love. I'm genuinely grateful that I got to know you. You came into my life and somehow made me discover things about myself that I never really noticed before. You made me see things differently, understand myself a little better, and become more aware of the little things around me. I never expected that getting to know someone could make me discover so much about myself, and I'm really thankful that it's you.</p>
   <p>I want you to know how much I appreciate you. Not just for the things you do for me, but for who you are as a person. I love your smile, your eyes, your lips, your hands, the way you talk, the way you express yourself, and even the little things you probably don't notice. I love your personality, your attitude, and how you handle things. I love that you can be honest with me and that you're willing to talk things through. I appreciate that more than you know.</p>
-  <p>I love listening to you, whether we're talking about something serious or just random things. I love our conversations, our laughs, our time together, and even our simple hatid-sundo moments. I don't need every moment to be something special or grand. Being with you is already something I look forward to.</p>
+  <p>I love listening to you, whether we're talking about something serious or just random things. I especially love our late-night talks, even those moments when you slowly drift off and end up falling asleep before me. I honestly find it cute, and sometimes I just find myself smiling knowing that you're already sleeping peacefully. I don't mind being the one still awake. Those little moments mean more to me than you probably realize.</p>
+  <p>I also love our simple hatid-sundo moments and our little galas together. It doesn't always have to be somewhere fancy or anything big. Even the simplest trips become something I look forward to when I'm with you. And honestly, making sure you get home safely is something I'll always gladly do. It's a little mission of mine, and one I wouldn't mind doing over and over again. What matters to me is getting to spend those moments with you and knowing you're safe.</p>
+  <p>And I hope we get to make so many more memories together. More random conversations, late-night talks, little adventures, spontaneous gala, and ordinary days that somehow become special just because we're together. I want to look back someday and smile at all these little moments we've shared.</p>
   <p>And love, I know I might not always know how to express everything I'm feeling. Sometimes I may struggle to find the right words, and sometimes I might not get things right. I'm sorry for the times I may have done something without realizing that it could hurt you or make you uncomfortable. I never want you to feel like your feelings don't matter to me. I want to keep learning how to understand you better, listen to you, and be more aware of my actions.</p>
   <p>To be honest, this is my first time being in a relationship this deep, and there are still things I'm learning along the way. I know I won't get everything right immediately, but I'm willing to learn, to understand, and to grow with you. I'm willing to give my time, effort, honesty, and everything I can genuinely give, because it's you.</p>
   <p>I want to be genuine with you, love. I want you to feel that you can be yourself around me, that you can tell me what's on your mind, and that you don't have to hide how you feel. I want us to be honest with each other, talk things through, and understand each other even when things aren't always easy.</p>
   <p>I'm not saying all of this because I have everything figured out. I don't. I just know that I'm grateful to have you, and I want to give this relationship the care and effort it deserves.</p>
-  <p>Thank you for coming into my life. Thank you for letting me know you, for being honest with me, and for being exactly who you are. I may not always be the best at saying these things, but please know that I appreciate you more than I can put into words.</p>
+  <p>Thank you for coming into my life. Thank you for letting me know you, for being honest with me, and for being exactly who you are. Thank you for every conversation, every laugh, every little gala, and every quiet moment we've shared. I may not always be the best at saying these things, but please know that I appreciate you more than I can put into words.</p>
   <p>I'm so happy it's you, Kristine.</p>
   <p class="lv">I love you so much, my girl. ♡</p>
   <p class="sg">Always yours,<br>Kevinn. ♡</p>
@@ -183,7 +185,7 @@ body.reading #ez{opacity:0;transform:translateY(60px);pointer-events:none}
  </div>
 </div></div></div>
 
-<div id="fin" aria-live="polite"><button id="finb">I love you, Kristine. ♡</button></div>
+<div id="fin" aria-live="polite"><button id="finb">I love you, my girl. ♡</button></div>
 <div id="pl" role="region" aria-label="Music player">
  <span id="art" aria-hidden="true">♪<img id="ai" alt="" hidden></span>
  <div class="mi"><b>Aphrodite</b><span>The Ridleys</span></div>
@@ -193,10 +195,14 @@ body.reading #ez{opacity:0;transform:translateY(60px);pointer-events:none}
 
 <script>
 /* ===== YOUR SONG =====
-   "Aphrodite" by The Ridleys can't be embedded here (it's copyrighted), so use your own legitimate copy:
-   save it as  aphrodite.mp3  in the SAME folder as this file. Change AUDIO_SRC if you name it differently. */
+   Path is resolved RELATIVE TO THIS PAGE, so it works on a GitHub Pages project site
+   (https://USER.github.io/REPO/) as long as the file really is at that spot in the repo.
+   - Same folder as index.html:  "aphrodite.mp3"
+   - In a subfolder, e.g. assets/: "assets/aphrodite.mp3"
+   GitHub Pages is CASE-SENSITIVE: "Aphrodite.mp3" and "aphrodite.mp3" are different files.
+   Use EXACTLY the filename shown in your repository (avoid spaces/special characters). */
 const AUDIO_SRC = "aphrodite.mp3";
-/* Optional album art: save the official cover as aphrodite.jpg next to this file. Without it, a music-note placeholder shows. */
+/* Optional album art (same rules as above). Without it, a music-note placeholder shows. */
 const ART_SRC = "aphrodite.jpg";
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -273,22 +279,99 @@ $('#close').onclick=closeEnv;
 function hideFin(){$('#fin').classList.remove('show')}
 $('#finb').onclick=()=>{const r=$('#finb').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,22);heart(r.left+r.width/2,r.top);setTimeout(hideFin,500)};
 
-/* ---------- music: one audio element, never restarted ---------- */
-const au=new Audio(AUDIO_SRC),mu=$('#mu'),tip=$('#mt');au.loop=true;au.preload='auto';
-let userOff=false,broken=false,tt,nt;
-function toast(t,keep){tip.textContent=t;tip.classList.add('show');clearTimeout(tt);if(!keep)tt=setTimeout(()=>tip.classList.remove('show'),5000)}
+/* ---------- music ----------
+   ONE <audio> element for the whole page: created once, never recreated, never restarted by
+   opening/closing the letter. Icon state comes ONLY from real media events (playing / pause /
+   waiting), never from "I called play()". Failures are classified before any message is shown. */
+const AUDIO_URL=new URL(AUDIO_SRC,document.baseURI).href;   /* absolute URL the browser really requests */
+const au=new Audio(),mu=$('#mu'),tip=$('#mt');
+au.loop=true;au.preload='auto';au.setAttribute('playsinline','');
+au.src=AUDIO_URL;
+const A={userOff:false,failed:null,asked:false,diagBusy:false};
+let tt,nt;
+const LOG=(ev,x)=>console.info('[music] '+ev,Object.assign({url:au.currentSrc||AUDIO_URL,networkState:au.networkState,readyState:au.readyState,paused:au.paused},x||{}));
+
+function toast(t,keep,ms){tip.textContent=t;tip.classList.add('show');clearTimeout(tt);if(!keep)tt=setTimeout(()=>tip.classList.remove('show'),ms||5000)}
 function note(){if(RM)return;const n=document.createElement('div');n.className='nt';n.textContent=Math.random()<.5?'♪':'♫';n.style.left=(22+Math.random()*34)+'px';document.body.appendChild(n);setTimeout(()=>n.remove(),2700)}
-function ui(p){mu.classList.toggle('p',p);mu.setAttribute('aria-pressed',p);mu.setAttribute('aria-label',p?'Pause music':'Play music');mu.textContent=p?'❚❚':'▶';clearInterval(nt);if(p){tip.classList.remove('show');note();nt=setInterval(note,1700)}}
-au.addEventListener('play',()=>ui(true));au.addEventListener('pause',()=>ui(false));
-au.addEventListener('error',()=>{broken=true;ui(false);toast('Add the song file "'+AUDIO_SRC+'" next to this page to play "Aphrodite".')});
-const tryPlay=()=>au.play().catch(()=>{if(!broken)toast('♪ Tap anywhere to play our song',true)});
-mu.onclick=()=>{if(!au.paused){userOff=true;au.pause()}else{userOff=false;broken=false;tryPlay()}};
-/* iPhone Safari blocks autoplay, so the first tap anywhere starts the song (unless she paused it herself) */
-document.addEventListener('click',e=>{if(au.paused&&!userOff&&!broken&&!e.target.closest('#pl'))tryPlay()},true);
-tryPlay();
-const im=$('#ai');im.onload=()=>{im.hidden=false};im.src=ART_SRC;
-if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:'Aphrodite',artist:'The Ridleys',artwork:[{src:ART_SRC}]});
-addEventListener('pagehide',()=>{au&&au.pause()});
+/* state: 'play' (audible) | 'load' (requested, buffering) | 'pause' */
+function ui(state){const p=state==='play';
+ mu.classList.toggle('p',state!=='pause');mu.setAttribute('aria-pressed',state!=='pause');
+ mu.setAttribute('aria-label',p?'Pause music':state==='load'?'Loading music':'Play music');
+ mu.textContent=p?'❚❚':state==='load'?'…':'▶';
+ clearInterval(nt);if(p){tip.classList.remove('show');note();nt=setInterval(note,1700)}}
+
+/* classify a failure and say what is REALLY wrong */
+function fail(msg,detail){A.failed={msg};A.diagBusy=false;console.error('[music] '+msg,detail||'');ui('pause');if(A.asked)toast(msg,false,12000)}
+async function diagnose(e){
+ if(A.diagBusy||A.failed)return;A.diagBusy=true;
+ const code=au.error?au.error.code:0;            /* 1 aborted, 2 network, 3 decode, 4 source not supported */
+ if(code===1){A.diagBusy=false;return}
+ const nm='"'+AUDIO_SRC+'"';
+ if(location.protocol==='file:'){
+  return fail(code===2?'The browser could not read '+nm+'. Keep it in the same folder as this page.':'This browser could not play '+nm+'. The file may be damaged or not a real MP3.',e);
+ }
+ let res;
+ try{res=await fetch(AUDIO_URL,{headers:{Range:'bytes=0-1023'},cache:'no-store'})}
+ catch(err){return fail('Could not reach the server. Check your internet connection, then tap ▶ to try again.',err)}
+ if(res.status===404)return fail('Song file not found (404): '+nm+'. Check its exact filename (capital letters count) and folder.',res.url);
+ if(!res.ok)return fail('The server had a problem sending the song (HTTP '+res.status+'). Please tap ▶ to try again in a moment.',res.url);
+ const ct=(res.headers.get('content-type')||'').toLowerCase(),cr=res.headers.get('content-range'),cl=+res.headers.get('content-length')||0;
+ const m=cr&&cr.match(/\/(\d+)$/),total=m?+m[1]:(res.status===200?cl:0);
+ let first=new Uint8Array(0);
+ try{const rd=res.body&&res.body.getReader&&res.body.getReader();
+  if(rd){const r=await rd.read();first=r.value||first;rd.cancel().catch(()=>{})}else first=new Uint8Array(await res.arrayBuffer())}catch(err){}
+ const head=new TextDecoder().decode(first.slice(0,64));
+ const looksMp3=(first[0]===0x49&&first[1]===0x44&&first[2]===0x33)||(first[0]===0xFF&&(first[1]&0xE0)===0xE0);
+ if(/^version https:\/\/git-lfs/.test(head))return fail('The song on the website is only a Git LFS placeholder, not the real MP3. Re-upload the MP3 as a normal file.',head);
+ if(ct.indexOf('text/')===0||/^\s*<(!doctype|html)/i.test(head))return fail('That address returned a web page, not audio. The MP3 path is probably wrong.',ct);
+ if(total&&total<50000)return fail('The song file on the website is too small ('+total+' bytes) to be the real MP3. Re-upload it.',total);
+ if(!looksMp3)return fail('The file was found, but it does not look like MP3 data. Re-export it as a standard .mp3 and upload again.',ct);
+ if(code===2)return fail('The connection dropped while loading the song. Tap ▶ to try again.',e);
+ fail('The song downloaded fine, but this browser could not decode it. Re-export it as a standard MP3 and upload again.',e);
+}
+function reload(){A.failed=null;A.diagBusy=false;au.src=AUDIO_URL+(AUDIO_URL.indexOf('?')<0?'?':'&')+'r='+Date.now();au.load()}   /* cache-bust only on a retry */
+
+/* the ONLY place play() is called */
+function start(auto){
+ if(A.failed){if(auto)return;reload()}
+ if(!auto){A.asked=true;ui('load')}
+ const p=au.play();
+ if(p&&p.catch)p.catch(e=>{
+  if(e&&e.name==='AbortError')return;                         /* interrupted by pause()/load(): not a fault */
+  if(e&&e.name==='NotAllowedError'){                           /* autoplay policy: NOT a missing file */
+   ui('pause');
+   if(auto)toast('♪ Tap anywhere to play our song',true);
+   else toast('Your browser blocked playback. Tap ▶ once more to start our song.');
+   return}
+  if(au.error)return;                                          /* the 'error' event reports it */
+  diagnose(e)});
+}
+
+/* diagnostics + real state */
+['loadstart','loadedmetadata','canplay'].forEach(ev=>au.addEventListener(ev,()=>LOG(ev)));
+au.addEventListener('playing',()=>{LOG('playing');A.failed=null;ui('play')});
+au.addEventListener('pause',()=>{LOG('pause');ui('pause')});
+au.addEventListener('waiting',()=>{LOG('waiting');if(!au.paused)ui('load')});
+au.addEventListener('stalled',()=>{LOG('stalled');if(!au.paused){ui('load');toast('Still loading the song…')}});
+au.addEventListener('error',()=>{LOG('error',{code:au.error&&au.error.code});diagnose(au.error)});
+
+mu.onclick=()=>{if(!au.paused){A.userOff=true;au.pause()}else{A.userOff=false;start(false)}};
+/* first tap anywhere is a legitimate gesture: start the song (unless she paused it herself).
+   Not used while a failure is pending – then only the ▶ button retries, so errors never spam. */
+document.addEventListener('click',e=>{
+ if(e.target.closest('#pl')||A.userOff)return;
+ if(A.failed){if(!A.asked){A.asked=true;toast(A.failed.msg,false,12000)}return}
+ if(au.paused)start(false)},true);
+start(true);   /* polite attempt only; if the browser blocks it we just show a hint, nothing depends on it */
+
+const im=$('#ai');
+const meta=art=>{if(window.MediaMetadata&&'mediaSession' in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:'Aphrodite',artist:'The Ridleys',artwork:art?[{src:new URL(ART_SRC,document.baseURI).href}]:[]})};
+meta(false);
+im.onload=()=>{im.hidden=false;meta(true)};im.onerror=()=>{};im.src=ART_SRC;
+if('mediaSession' in navigator){try{
+ navigator.mediaSession.setActionHandler('play',()=>{A.userOff=false;start(false)});
+ navigator.mediaSession.setActionHandler('pause',()=>{A.userOff=true;au.pause()})}catch(e){}}
+addEventListener('pagehide',()=>{au.pause()});
 </script>
 </body>
 </html>
