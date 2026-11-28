@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8dfe3">
+<title>For my girl, Kristine Joy ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#a9475f;--rose:#d9788f;--ivory:#fff8f0;--ink:#5a3a42;--script:"Pinyon Script","Snell Roundhand","Brush Script MT",cursive;--serif:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body{height:100dvh;display:flex;flex-direction:column;align-items:center;background:radial-gradient(ellipse at 50% 28%,#fff3ee,#f9dce2 55%,#eeb3c2);color:var(--ink);font-family:var(--serif);touch-action:manipulation;user-select:none;-webkit-user-select:none;
+padding:calc(env(safe-area-inset-top,0px) + 6px) 0 calc(env(safe-area-inset-bottom,0px) + 72px)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.blob{position:fixed;border-radius:50%;pointer-events:none;z-index:0}
+.b1{width:70vmax;height:70vmax;left:-30vmax;top:-25vmax;background:radial-gradient(#fff6f0,transparent 65%)}
+.b2{width:60vmax;height:60vmax;right:-30vmax;bottom:-20vmax;background:radial-gradient(#f3a5ba88,transparent 65%)}
+@keyframes dr{to{transform:translate(6vmax,5vmax) scale(1.1)}}
+.pw{position:fixed;top:0;left:0;z-index:6;pointer-events:none;width:11px;height:14px;border-radius:100% 0 100% 0;background:var(--c);opacity:0;will-change:transform;animation:pf var(--t) linear var(--dl) infinite}
+@keyframes pf{0%{opacity:0;transform:translate3d(var(--x),-6vh,0) rotate(0)}10%{opacity:.8}50%{transform:translate3d(calc(var(--x) + var(--dx)),50vh,0) rotate(200deg)}90%{opacity:.8}100%{opacity:0;transform:translate3d(var(--x),108vh,0) rotate(400deg)}}
+.halo{position:absolute;left:50%;top:2%;width:130vw;max-width:620px;aspect-ratio:1;transform:translateX(-50%);background:radial-gradient(circle,#fff 0,#ffe0e8aa 32%,transparent 66%);animation:pu 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes pu{50%{opacity:.6;transform:translateX(-50%) scale(1.06)}}
+#bw{position:relative;z-index:2;flex:1;min-height:0;width:100%;max-width:520px;display:flex;transition:opacity 1.2s}
+#bq{width:100%;height:100%;overflow:visible;position:relative}
+body.reading #bw{opacity:.4}
+#bm{position:absolute;z-index:8;left:50%;top:calc(env(safe-area-inset-top,0px) + 8px);transform:translate(-50%,-6px);max-width:min(86vw,340px);text-align:center;padding:.6rem 1rem;border-radius:18px;background:#fff8f0ee;box-shadow:0 8px 24px #a9475f33;font-style:italic;font-size:1.08rem;line-height:1.3;opacity:0;pointer-events:none;transition:.5s}
+#bm.show{opacity:1;transform:translate(-50%,0)}
+
+/* flowers */
+.fl{cursor:pointer}
+.pt,.lfp,.bl{transform-origin:0 0}
+.pt{transform:scale(0);opacity:0}
+.st{stroke-dasharray:1;stroke-dashoffset:1;stroke-linecap:round}
+.lfp{transform:scale(0)}.wp,.rb{opacity:0}
+.play .pt{animation:un 1.7s cubic-bezier(.2,.9,.25,1.15) both;animation-delay:calc(var(--d) + var(--k)*.1s)}
+@keyframes un{from{transform:scale(0) rotate(-20deg);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
+.play .st{animation:rs 1.6s ease-out forwards;animation-delay:var(--sd)}
+@keyframes rs{to{stroke-dashoffset:0}}
+.play .lfp{animation:lg 1.6s cubic-bezier(.2,.9,.3,1) both,sw 7s ease-in-out 3s infinite;animation-delay:var(--ld),3s}
+@keyframes lg{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes sw{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.play .wp{animation:fi 1.4s .1s forwards}.play .rb{animation:fi 1.4s 4.6s forwards}
+@keyframes fi{to{opacity:1}}
+.play .bl{animation:sw 6s ease-in-out infinite;animation-delay:calc(var(--d) + 2s)}
+.hr{position:fixed;z-index:20;pointer-events:none;color:#e0577b;font-size:1.5rem;animation:hu 1.5s ease-out forwards;transform:translate(-50%,-50%)}
+@keyframes hu{to{opacity:0;transform:translate(-50%,-190%) scale(1.5) rotate(12deg)}}
+
+/* envelope zone */
+#ez{position:relative;z-index:4;flex:none;display:flex;flex-direction:column;align-items:center;gap:.35rem;padding-top:4px;transition:opacity .9s,transform 1s}
+body.reading #ez{opacity:0;transform:translateY(60px);pointer-events:none}
+#ew{perspective:1100px;padding-top:34px;margin-top:-34px}
+.env{position:relative;width:min(74vw,290px,38dvh);aspect-ratio:4/2.9;cursor:pointer;animation:fl 5s ease-in-out infinite;border-radius:6px}
+.env::before{content:"";position:absolute;inset:-16%;background:radial-gradient(#fff9,#ffd4de77 45%,transparent 70%);z-index:-1;animation:pg 3.5s ease-in-out infinite}
+@keyframes pg{50%{opacity:.45}}
+@keyframes fl{50%{transform:translateY(-5px)}}
+.env>*{position:absolute;pointer-events:none}
+.eb{inset:0;background:#e69fb1;border-radius:6px;box-shadow:0 18px 30px #a9475f55,0 3px 8px #a9475f40}
+.lt{left:5%;right:5%;top:5%;bottom:5%;background:var(--ivory);z-index:2;border-radius:3px;transition:transform 1.4s cubic-bezier(.45,0,.2,1) .7s;background-image:repeating-linear-gradient(transparent 0 13px,#e69fb166 13px 14px)}
+.tx::after{content:"";position:absolute;inset:0;opacity:.2;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+.fa,.fb,.fc{inset:0;z-index:3;border-radius:6px}
+.fa{background:linear-gradient(100deg,#f8c9d5,#f3b5c6);clip-path:polygon(0 0,52% 56%,0 100%)}
+.fb{background:linear-gradient(260deg,#f8cfda,#efaabd);clip-path:polygon(100% 0,48% 56%,100% 100%)}
+.fc{background:linear-gradient(#fbd9e2,#f6c2d0);clip-path:polygon(0 100%,50% 50%,100% 100%);filter:drop-shadow(0 -2px 3px #a9475f40)}
+.nm{left:0;right:0;bottom:7%;z-index:4;text-align:center;font-family:var(--script);font-size:clamp(1.3rem,6.2vw,1.65rem);color:var(--deep);line-height:1.05;text-shadow:0 1px 0 #fff8}
+.fp{left:0;right:0;top:0;height:58%;z-index:5;transform-origin:top;background:linear-gradient(#fbd0db,#f2b0c3);clip-path:polygon(0 0,100% 0,50% 100%);transform:perspective(900px) rotateX(0);transition:transform 1s cubic-bezier(.5,0,.2,1),background 1s;filter:drop-shadow(0 5px 3px #a9475f66)}
+.env.open{animation:none}
+.env.open .fp{transform:perspective(900px) rotateX(180deg);z-index:1;background:linear-gradient(#e394a9,#e69fb1);transition:transform 1s cubic-bezier(.5,0,.2,1),z-index 0s .45s,background 1s}
+.env.open .lt{transform:translateY(-62%)}
+#seal{left:50%;top:50%;width:54px;height:54px;margin:-27px;z-index:6;border-radius:48% 52% 50% 50%/52% 48% 52% 48%;background:radial-gradient(circle at 34% 28%,#f6a8bb,#c8506f 70%,#a23a58);box-shadow:0 4px 9px #7a1f3866,inset 0 -3px 5px #7a1f3866,inset 0 3px 4px #fff5;color:#ffe6ec;font-size:1.5rem;display:grid;place-items:center;animation:bt 2.4s ease-in-out infinite;transition:.6s}
+#seal::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1px solid #ffd1dc88}
+@keyframes bt{50%{transform:scale(1.08)}}
+.env.open #seal{animation:none;opacity:0;transform:scale(1.7) rotate(20deg)}
+.cap{font-family:var(--script);font-size:clamp(1.55rem,7vw,1.9rem);color:var(--deep);line-height:1.1;text-align:center}
+.tap{font-style:italic;font-size:.95rem;opacity:.7;animation:pu2 2.4s ease-in-out infinite}
+@keyframes pu2{50%{opacity:.35}}
+
+/* letter sheet */
+#sheet{position:fixed;z-index:30;left:14px;right:14px;top:calc(env(safe-area-inset-top,0px) + 14px);bottom:calc(env(safe-area-inset-bottom,0px) + 80px);max-width:440px;margin:0 auto;
+background:linear-gradient(#fffaf3,#fff2e8);border-radius:4px;box-shadow:0 24px 50px #a9475f55;display:flex;visibility:hidden;opacity:0;transform-origin:50% 50%;transform:translateY(var(--ty,34vh)) scale(var(--sc,.4));will-change:transform,opacity}
+#sheet::before{content:"";position:absolute;inset:7px;border:1px solid #d9788f88;outline:1px solid #d9788f44;outline-offset:3px;pointer-events:none}
+#sheet.on{visibility:visible;animation:ex 1.2s cubic-bezier(.25,.8,.25,1) forwards}
+#sheet.off{visibility:visible;animation:ex 1s reverse both}
+@keyframes ex{from{opacity:0;transform:translateY(var(--ty,34vh)) scale(var(--sc,.4))}25%{opacity:1}to{opacity:1;transform:none}}
+.corner{position:absolute;width:62px;opacity:.75;pointer-events:none;z-index:2}.c1{top:2px;right:2px}.c2{bottom:2px;left:2px;transform:rotate(180deg)}
+#ls{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:26px 24px 20px;user-select:text;-webkit-user-select:text;scrollbar-width:none}
+#ls::-webkit-scrollbar{display:none}
+#ls p{font-size:clamp(1.15rem,5vw,1.3rem);line-height:1.5;margin-bottom:.85em;font-weight:500;opacity:0}
+#sheet.on p{animation:fi .9s both;animation-delay:calc(var(--i)*.18s + .7s)}
+#ls p.h{font-family:var(--script);font-size:1.95rem;color:var(--deep);line-height:1.2}
+#ls p.lv{font-family:var(--script);font-size:2.2rem;color:var(--deep);text-align:center;line-height:1.2;margin:.6em 0 .1em}
+#ls p.sg{font-family:var(--script);font-size:2.1rem;line-height:1.15;color:var(--deep);text-align:right;margin-top:.6em}
+.pill{min-height:48px;padding:.5rem 1.6rem;border-radius:99px;font-size:1.12rem;font-style:italic;background:#fff8f0;color:var(--deep);box-shadow:0 0 0 1px #d9788f77;display:block;margin:1rem auto .4rem}
+
+#pl{position:fixed;z-index:40;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:6px 8px 6px 6px;border-radius:16px;background:#fff8f0f2;box-shadow:0 0 0 1px #d9788f55,0 6px 16px #a9475f33;max-width:calc(100vw - 24px)}
+#art{position:relative;width:44px;height:44px;border-radius:8px;overflow:hidden;flex:none;background:linear-gradient(135deg,#f3a9bd,#d9788f);display:grid;place-items:center;color:#fff;font-size:1.45rem}
+#art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mi{min-width:0;line-height:1.15;padding:0 6px 0 2px}.mi b{display:block;font-weight:500;font-size:1.12rem;color:var(--deep)}.mi span{font-size:.92rem;font-style:italic;opacity:.75}
+#mu{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(#e68aa1,#cd5f7c);color:#fff;font-size:1rem;box-shadow:0 4px 10px #cd5f7c66}
+#mu.p{animation:pg 2.4s infinite}
+#mt{position:fixed;z-index:41;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 72px);transform:translateX(-50%);max-width:min(88vw,300px);text-align:center;padding:.5rem .9rem;border-radius:14px;background:#fff8f0;box-shadow:0 6px 18px #a9475f40;font-size:1rem;font-style:italic;line-height:1.3;color:var(--deep);opacity:0;pointer-events:none;transition:opacity .4s}
+#mt.show{opacity:1}
+.nt{position:fixed;z-index:39;left:30px;bottom:calc(env(safe-area-inset-bottom,0px) + 56px);color:var(--rose);font-size:1.3rem;pointer-events:none;animation:nu 2.6s ease-out forwards}
+@keyframes nu{to{opacity:0;transform:translate(26px,-90px) rotate(18deg)}}
+#fin{position:fixed;z-index:35;inset:0;display:grid;place-items:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 1s,visibility 1s}
+#fin.show{opacity:1;visibility:visible;pointer-events:auto}
+#fin button{font-family:var(--script);font-size:clamp(2rem,9vw,2.5rem);line-height:1.2;color:var(--deep);text-align:center;padding:1.1rem 1.9rem;border-radius:28px;background:#fff8f0ee;box-shadow:0 0 0 1px #d9788f66,0 16px 40px #a9475f44;transform:scale(.92);transition:transform 1.2s cubic-bezier(.25,.8,.25,1)}
+#fin.show button{transform:none}
+@media(max-height:700px){.tap{display:none}}
+@media(max-height:520px) and (orientation:landscape){body{flex-direction:row;justify-content:center;gap:2vw}#ez{justify-content:center}.tap{display:none}.env{width:min(36vw,250px)}#sheet{bottom:14px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div>
+<div id="pw" aria-hidden="true"></div>
+
+<div id="bw"><div class="halo"></div><div id="bm" role="status" aria-live="polite"></div>
+ <svg id="bq" viewBox="0 0 390 480" preserveAspectRatio="xMidYMax meet" role="group" aria-label="Bouquet of pink lilies and pink tulips"></svg></div>
+
+<div id="ez">
+ <div id="ew"><div class="env" id="env" role="button" tabindex="0" aria-label="Tap the envelope to read my letter">
+  <div class="eb tx"></div><div class="lt"></div>
+  <div class="fa tx"></div><div class="fb tx"></div><div class="fc tx"></div>
+  <div class="nm">For my girl,<br>Kristine Joy ♡</div>
+  <div class="fp tx"></div><div id="seal">♥</div>
+ </div></div>
+ <p class="cap">I wrote something for you, love.</p>
+ <p class="tap">tap the envelope</p>
+</div>
+
+<div id="sheet" role="dialog" aria-label="Love letter" aria-modal="true">
+ <svg class="corner c1" viewBox="-40 -80 80 90" aria-hidden="true"></svg><svg class="corner c2" viewBox="-40 -80 80 90" aria-hidden="true"></svg>
+ <div id="ls" tabindex="0">
+  <p class="h">Hi Kristine my Love. ♡</p>
+  <p>I just want to take a little moment to say thank you.</p>
+  <p>Thank you for coming into my life, love. I'm really grateful that I got to know you. Since you came, some things in me have changed, and I've started seeing things about myself that I never really noticed before.</p>
+  <p>You made me more aware of things I used to overlook. The way I think, the way I see people, even the little things around me. You made me realize there's still so much about myself that I can learn and understand. Honestly, I'm really thankful for that.</p>
+  <p>I also want to thank you for being honest with me. There were times I felt like I was giving my time, effort, and attention to people who didn't appreciate it the way I thought they would. Then you came along and reminded me that there are still people who mean what they say and stay true to themselves. I'm really glad I met someone like you.</p>
+  <p>I love the way you talk, love. The way you express yourself and share your thoughts with me. I could listen to you even when we're just talking about random things, and I wouldn't get tired of it.</p>
+  <p>I love your smile, your personality, your little habits, all the things that make you you. Even the little things you probably don't notice about yourself, I notice them, and I appreciate them. I don't think you realize how much they mean to me.</p>
+  <p>I love our little moments together. Our conversations, our random laughs, the time we spend together, and even our hatid-sundo moments. They might seem simple, but they really make me happy. It's never been about how big the moment is or how much we spend. It's just being with you. Even the simplest things become something I look forward to when it's with you.</p>
+  <p>I also want to say sorry. I'm sorry for the times I may have said or done something that hurt you, made you uncomfortable, or made you feel like I wasn't thinking about your feelings. I know I don't always realize right away what I did wrong, but that doesn't make your feelings any less important. That's on me, not on you.</p>
+  <p>I'm still learning, love. I'm trying to be more aware of what I do and how it affects you, and I really want to understand you better. I'm not perfect, and I won't pretend to be. But I'm willing to listen, learn, and do better, because I don't want to keep doing things that hurt you.</p>
+  <p>You deserve to feel appreciated, respected, and loved, and I want to keep becoming someone who can give you that.</p>
+  <p>Thank you for being patient with me, and for being honest with me. Thank you for the little things you do, even the ones you probably think aren't a big deal. They are to me. And most of all, thank you for being yourself.</p>
+  <p>I'm really happy you came into my life, love.</p>
+  <p class="lv">I love you, my girl. ♡</p>
+  <p class="sg">Always yours,<br>Kevinn. ♡</p>
+  <button class="pill" id="close">Back to my flowers</button>
+ </div>
+</div>
+
+<div id="fin" aria-live="polite"><button id="finb">I love you, my girl. ♡</button></div>
+<div id="pl" role="region" aria-label="Music player">
+ <span id="art" aria-hidden="true">♪<img id="ai" alt="" hidden></span>
+ <div class="mi"><b>Aphrodite</b><span>The Ridleys</span></div>
+ <button id="mu" aria-label="Play music" aria-pressed="false">▶</button>
+</div>
+<div id="mt" role="status"></div>
+
+<script>
+/* ===== YOUR SONG =====
+   "Aphrodite" by The Ridleys can't be embedded here (it's copyrighted), so use your own legitimate copy:
+   save it as  aphrodite.mp3  in the SAME folder as this file. Change AUDIO_SRC if you name it differently. */
+const AUDIO_SRC = "aphrodite.mp3";
+/* Optional album art: save the official cover as aphrodite.jpg next to this file. Without it, a music-note placeholder shows. */
+const ART_SRC = "aphrodite.jpg";
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- flowers ---------- */
+const lily=(c,d)=>{let s='';[1,0].forEach(o=>{for(let i=0;i<3;i++){const a=i*120+(o?60:0),k=i*2+o;
+ s+=`<g transform="rotate(${a}) scale(${o?.9:1})"><path class="pt" style="--k:${k};--d:${d}s" d="M0 0C-22 -18 -22 -56 -3 -80C0 -83 3 -83 6 -80C22 -56 22 -18 0 0Z" fill="url(#lg${c})" stroke="#c9577a" stroke-opacity=".28" stroke-width=".8"/>
+ <g class="pt" style="--k:${k};--d:${d}s"><path d="M0 -4V-60M-6 -8Q-9 -34 -4 -54M6 -8Q9 -34 4 -54" stroke="#c4466d" stroke-opacity=".38" fill="none" stroke-width="1.1"/><circle cx="-4" cy="-16" r="1.2" fill="#b03a62"/><circle cx="4" cy="-24" r="1.1" fill="#b03a62"/><circle cx="-3" cy="-32" r="1" fill="#b03a62"/><circle cx="5" cy="-13" r="1" fill="#b03a62"/><circle cx="1" cy="-40" r=".9" fill="#b03a62"/></g></g>`}});
+ s+=`<circle class="pt" style="--k:6;--d:${d}s" r="7" fill="#b9cf8e"/>`;
+ for(let i=0;i<6;i++){const a=(i*60+20)*Math.PI/180,x=Math.sin(a)*26,y=-Math.cos(a)*26;s+=`<g class="pt" style="--k:7;--d:${d}s"><path d="M0 0L${x} ${y}" stroke="#ecd2a8" stroke-width="1.3"/><ellipse cx="${x}" cy="${y}" rx="2.2" ry="5" fill="#c98a3c" transform="rotate(${i*60+20} ${x} ${y})"/></g>`}
+ return s};
+const tulip=(c,d)=>`<path class="pt" style="--k:0;--d:${d}s" d="M-8 0C-40 -6 -42 -52 -12 -80C-4 -52 -2 -18 -8 0Z" fill="url(#tg${c})" opacity=".92"/><path class="pt" style="--k:1;--d:${d}s" d="M8 0C40 -6 42 -52 12 -80C4 -52 2 -18 8 0Z" fill="url(#tg${c})" opacity=".92"/><path class="pt" style="--k:3;--d:${d}s" d="M-22 0C-32 -40 -12 -68 0 -90C12 -68 32 -40 22 0C10 9 -10 9 -22 0Z" fill="url(#tg${c})" stroke="#fff" stroke-opacity=".5" stroke-width=".9"/><path class="pt" style="--k:4;--d:${d}s" d="M0 -4C-4 -30 -3 -60 0 -82M-11 -4C-15 -28 -10 -52 -4 -74M11 -4C15 -28 10 -52 4 -74" stroke="#fff" stroke-opacity=".45" fill="none" stroke-width="1.1"/><path class="pt" style="--k:5;--d:${d}s" d="M-18 -6C-24 -34 -10 -60 -2 -80C-12 -56 -20 -30 -18 -6Z" fill="#fff" opacity=".28"/><path class="pt" style="--k:4;--d:${d}s" d="M-22 0C-10 9 10 9 22 0C10 3 -10 3 -22 0Z" fill="#b8456a" opacity=".25"/>`;
+/* x, y, type, scale, rotation, colour — 5 lilies + 7 tulips, balanced */
+const F=[[120,108,'t',1.08,-16,0],[270,106,'t',1.08,16,2],[195,88,'l',.9,0,1],
+[64,176,'l',.84,-32,0],[326,174,'l',.84,32,1],[146,172,'t',1.05,-8,1],[244,170,'t',1.05,8,0],
+[100,244,'t',1.0,-26,2],[290,242,'t',1.0,26,1],[195,212,'l',.9,0,0],[148,288,'t',.95,-12,0],[243,286,'l',.82,10,1],[195,290,'t',.95,0,2]];
+const MSG=["You have the prettiest smile, and I notice it every time.","You make ordinary days feel a little brighter.","I'm really, really glad it's you.","You deserve flowers on random Tuesdays, too.","Talking to you is my favorite part of the day.","Even the little things you do mean so much to me.","I hope you always see the good in yourself.","You're uniquely you, and I love that."];
+(function(){
+ const g=(id,a,b,c)=>`<linearGradient id="${id}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${a}"/><stop offset=".55" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>`;
+ let d=`<defs>${g('lg0','#e57d9d','#f7c4d2','#fff0f4')}${g('lg1','#d4607f','#f1a1b7','#fddde6')}${g('tg0','#dc6d8d','#f3adc0','#fde0e8')}${g('tg1','#e79ab0','#f9cad7','#fff2f5')}${g('tg2','#c9557a','#ea8aa5','#f7c2d0')}${g('lf','#587650','#7d9a6b','#a6be90')}
+ <linearGradient id="wp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbd2dc"/><stop offset=".5" stop-color="#f4a9bd"/><stop offset="1" stop-color="#e58aa3"/></linearGradient>
+ <linearGradient id="sat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d65b7e"/><stop offset=".32" stop-color="#ffd8e3"/><stop offset=".6" stop-color="#e0638a"/><stop offset="1" stop-color="#c9486c"/></linearGradient>
+ <linearGradient id="sat2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8708f"/><stop offset=".5" stop-color="#ffc9d8"/><stop offset="1" stop-color="#c9486c"/></linearGradient></defs>`;
+ [[-86,175,.2],[86,175,.25],[-64,200,.3],[64,200,.35],[-40,215,.4],[40,215,.45],[-104,150,.5],[104,150,.55],[-18,225,.6],[18,225,.65]].forEach(([r,L,dl])=>{
+  d+=`<g transform="translate(195 372) rotate(${r})"><path class="lfp" style="--ld:${dl}s" d="M0 0C-30 -${L*.3} -24 -${L*.75} 0 -${L}C24 -${L*.75} 30 -${L*.3} 0 0Z" fill="url(#lf)"/><path d="M0 0V-${L*.88}" stroke="#46633d" stroke-opacity=".45" fill="none" style="pointer-events:none"/></g>`});
+ F.forEach(([x,y],i)=>{const sx=195+(x-195)*.14,dl=.1+i*.07;d+=`<path class="st" pathLength="1" style="--sd:${dl}s" d="M${x} ${y}Q${(x+sx)/2+(x<195?-8:8)} ${(y+372)/2} ${sx} 372" stroke="#6a885b" stroke-width="3.6" fill="none"/>`});
+ d+=`<g class="wp"><path d="M30 318L360 318L242 478L148 478Z" fill="#fbf0e4" stroke="#e6cfb4" stroke-width=".8"/></g>`;
+ F.forEach(([x,y,t,s,r,c],i)=>{const dl=(1.3+i*.3).toFixed(2);d+=`<g class="fl" data-i="${i}" tabindex="0" role="button" aria-label="${t=='l'?'Pink lily':'Pink tulip'}: tap for a message" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><g class="bl" style="--d:${dl}s"><circle r="56" cy="-34" fill="transparent"/>${t=='l'?lily(c,dl):tulip(c,dl)}</g></g>`});
+ d+=`<g class="wp"><path d="M58 346Q195 322 332 346L242 480L148 480Z" fill="url(#wp)"/><path d="M58 346L195 404L148 480Z" fill="#fff" opacity=".22"/><path d="M332 346L195 404L242 480Z" fill="#b8456a" opacity=".16"/><path d="M58 346Q92 338 126 345Q160 334 195 343Q230 334 264 345Q298 338 332 346L332 352Q195 326 58 352Z" fill="#fff" opacity=".4"/><path d="M195 352L168 480M195 352L222 480M195 372L196 480" stroke="#fff" stroke-opacity=".25" fill="none"/></g>`;
+ d+=`<g class="rb fl" id="rib" tabindex="0" role="button" aria-label="Ribbon: tap for a surprise"><path d="M98 398Q195 414 292 398L288 421Q195 437 102 421Z" fill="url(#sat)"/><path d="M195 410C160 372 118 376 126 408C132 430 168 422 195 410Z" fill="url(#sat2)"/><path d="M195 410C230 372 272 376 264 408C258 430 222 422 195 410Z" fill="url(#sat2)"/><path d="M190 418L160 470Q172 464 182 472L196 424ZM200 418L230 470Q218 464 208 472L194 424Z" fill="url(#sat2)"/><path d="M140 394Q158 388 180 406" stroke="#fff" stroke-opacity=".65" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="195" cy="412" rx="13" ry="11" fill="#d4547a"/><path d="M188 407Q195 402 202 407" stroke="#ffd3df" stroke-width="2" fill="none"/><rect x="100" y="380" width="190" height="60" fill="transparent"/></g>`;
+ $('#bq').innerHTML=d;
+ const dec=tulip(1,0).replace(/class="pt" style="[^"]*"/g,'style="transform:none;opacity:1"');
+ $$('.corner').forEach(e=>e.innerHTML=`<g transform="translate(-14 4) scale(.5)">${dec}</g><path d="M10 6Q4 -24 22 -52" stroke="#7d9a6b" fill="none" stroke-width="2"/><ellipse cx="20" cy="-30" rx="5" ry="11" fill="#a6be90" transform="rotate(30 20 -30)"/>`);
+})();
+setTimeout(()=>$('#bq').classList.add('play'),350);
+
+/* ---------- petals, hearts, messages ---------- */
+const PC=['#f7c6d2','#fde4ea','#ee9fb5','#fff3ee','#f3b3c3'],pw=$('#pw');
+if(!RM)for(let i=0;i<(innerWidth<500?9:16);i++){const p=document.createElement('i');p.className='pw';const st=p.style;
+ st.setProperty('--x',(Math.random()*95)+'vw');st.setProperty('--dx',(Math.random()*60-30)+'px');st.setProperty('--t',(11+Math.random()*9)+'s');st.setProperty('--dl',(-Math.random()*16)+'s');st.setProperty('--c',PC[i%5]);st.scale=.7+Math.random()*.7;pw.appendChild(p)}
+function burst(x,y,n=22){if(RM)return;for(let i=0;i<Math.min(n,26);i++){const p=document.createElement('i');p.className='pw';p.style.cssText=`animation:none;opacity:1;--c:${PC[i%5]};left:${x}px;top:${y}px`;document.body.appendChild(p);
+ const dx=(Math.random()-.5)*260,dy=-60-Math.random()*180;
+ p.animate([{transform:'translate3d(0,0,0) rotate(0)',opacity:1},{transform:`translate3d(${dx}px,${dy}px,0) rotate(180deg)`,opacity:1,offset:.45},{transform:`translate3d(${dx*1.2}px,${dy+260}px,0) rotate(400deg)`,opacity:0}],{duration:1500+Math.random()*700,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>p.remove()}}
+function heart(x,y){const h=document.createElement('div');h.className='hr';h.textContent=Math.random()<.5?'♡':'♥';h.style.left=x+'px';h.style.top=y+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),1600)}
+let mt,mi=0;function say(t){const m=$('#bm');m.classList.remove('show');clearTimeout(mt);setTimeout(()=>{m.textContent=t;m.classList.add('show')},200);mt=setTimeout(()=>m.classList.remove('show'),4600)}
+$$('.fl[data-i]').forEach(f=>{const act=()=>{say(MSG[mi++%MSG.length]);const r=f.getBoundingClientRect();heart(r.left+r.width/2,r.top+r.height/3)};
+ f.onclick=act;f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}}});
+const rib=$('#rib'),ribAct=()=>{const r=rib.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,46);heart(r.left+r.width/2,r.top)};
+rib.onclick=e=>{e.stopPropagation();ribAct()};rib.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();ribAct()}};
+$('#bq').addEventListener('pointerdown',e=>heart(e.clientX,e.clientY));
+
+/* ---------- envelope + letter ---------- */
+let busy=false;
+async function openEnv(){if(busy)return;busy=true;const e=$('#env');e.classList.add('open');
+ const r=e.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,22);
+ await sleep(2200);const s=$('#sheet');$$('#ls p').forEach((p,i)=>p.style.setProperty('--i',Math.min(i,9)));$('#ls').scrollTop=0;
+ const er=e.getBoundingClientRect();s.style.setProperty('--ty',(er.top+er.height/2-(s.offsetTop+s.offsetHeight/2))+'px');s.style.setProperty('--sc',Math.min(.6,er.width*.8/s.offsetWidth));
+ s.classList.remove('off');s.classList.add('on');document.body.classList.add('reading');setTimeout(()=>$('#ls').focus({preventScroll:true}),1300)}
+let finDone=false;
+async function closeEnv(){const s=$('#sheet');s.classList.remove('on');s.classList.add('off');document.body.classList.remove('reading');
+ if(!finDone){finDone=true;setTimeout(()=>{$('#fin').classList.add('show');setTimeout(hideFin,6500)},1100)}
+ await sleep(1000);s.classList.remove('off');s.style.visibility='';$('#env').classList.remove('open');await sleep(1200);busy=false}
+$('#env').onclick=openEnv;$('#env').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnv()}};
+$('#close').onclick=closeEnv;
+function hideFin(){$('#fin').classList.remove('show')}
+$('#finb').onclick=()=>{const r=$('#finb').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,22);heart(r.left+r.width/2,r.top);setTimeout(hideFin,500)};
+
+/* ---------- music: one audio element, never restarted ---------- */
+const au=new Audio(AUDIO_SRC),mu=$('#mu'),tip=$('#mt');au.loop=true;au.preload='auto';
+let userOff=false,broken=false,tt,nt;
+function toast(t,keep){tip.textContent=t;tip.classList.add('show');clearTimeout(tt);if(!keep)tt=setTimeout(()=>tip.classList.remove('show'),5000)}
+function note(){if(RM)return;const n=document.createElement('div');n.className='nt';n.textContent=Math.random()<.5?'♪':'♫';n.style.left=(22+Math.random()*34)+'px';document.body.appendChild(n);setTimeout(()=>n.remove(),2700)}
+function ui(p){mu.classList.toggle('p',p);mu.setAttribute('aria-pressed',p);mu.setAttribute('aria-label',p?'Pause music':'Play music');mu.textContent=p?'❚❚':'▶';clearInterval(nt);if(p){tip.classList.remove('show');note();nt=setInterval(note,1700)}}
+au.addEventListener('play',()=>ui(true));au.addEventListener('pause',()=>ui(false));
+au.addEventListener('error',()=>{broken=true;ui(false);toast('Add the song file "'+AUDIO_SRC+'" next to this page to play "Aphrodite".')});
+const tryPlay=()=>au.play().catch(()=>{if(!broken)toast('♪ Tap anywhere to play our song',true)});
+mu.onclick=()=>{if(!au.paused){userOff=true;au.pause()}else{userOff=false;broken=false;tryPlay()}};
+/* iPhone Safari blocks autoplay, so the first tap anywhere starts the song (unless she paused it herself) */
+document.addEventListener('click',e=>{if(au.paused&&!userOff&&!broken&&!e.target.closest('#pl'))tryPlay()},true);
+tryPlay();
+const im=$('#ai');im.onload=()=>{im.hidden=false};im.src=ART_SRC;
+if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:'Aphrodite',artist:'The Ridleys',artwork:[{src:ART_SRC}]});
+addEventListener('pagehide',()=>{au&&au.pause()});
+</script>
+</body>
+</html>
